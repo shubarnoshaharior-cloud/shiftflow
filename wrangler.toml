@@ -1,0 +1,10 @@
+name = "shiftflow"
+main = "dist/server/index.js"
+compatibility_date = "2026-12-01"
+# The hosted portfolio uses ChatGPT Sites to authenticate requests and connect D1.
+# To deploy independently, provision a D1 database and replace this placeholder:
+[[d1_databases]]
+binding = "DB"
+database_name = "shiftflow"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "."

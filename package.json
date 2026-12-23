@@ -1,0 +1,14 @@
+{
+  "name": "shiftflow",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test api.test.mjs",
+    "dev": "npm run build && node dev.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
